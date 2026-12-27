@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" role="img" aria-label="홈 화면 구조 개편 전후 비교" font-family="-apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<title>홈 화면 구조 개편 전후 비교</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#59636e"/></marker></defs>
+<rect width="1000" height="640" rx="12" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="32" y="44" font-size="18" fill="#1f2328" font-weight="700" text-anchor="start">홈 화면 구조: 개편 전과 후</text>
+<text x="32" y="68" font-size="13" fill="#59636e" font-weight="400" text-anchor="start">실제 화면이 아닌 구조 도식입니다</text>
+<rect x="60" y="100" width="280" height="470" rx="22" fill="#ffffff" stroke="#afb8c1" stroke-width="2"/>
+<text x="200.0" y="596" font-size="13" fill="#59636e" font-weight="600" text-anchor="middle">개편 전</text>
+<rect x="78" y="124" width="244" height="44" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="92" y="152" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">할 일 목록</text>
+<rect x="78" y="182" width="244" height="196" rx="8" fill="#fff8c5" stroke="#9a6700" stroke-width="1.5"/>
+<text x="92" y="210" font-size="14" fill="#1f2328" font-weight="700" text-anchor="start">체류 안내 카드</text>
+<text x="92" y="234" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">단계가 끝날 때마다 내용이 바뀜</text>
+<text x="92" y="252" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">할 일과 심사 상태를 번갈아 표시</text>
+<text x="92" y="270" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">서비스 3개를 카드 하나에서 처리</text>
+<rect x="92" y="314" width="216" height="44" rx="8" fill="#1f2328" stroke="#1f2328" stroke-width="1.5"/>
+<text x="200.0" y="341" font-size="13" fill="#ffffff" font-weight="600" text-anchor="middle">신규 발급 (메인 버튼)</text>
+<rect x="78" y="392" width="244" height="150" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="92" y="420" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">맞춤 서비스 목록</text>
+<rect x="92" y="436" width="216" height="30" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="104" y="456" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">체류기간 연장</text>
+<rect x="92" y="472" width="216" height="30" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="104" y="492" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">유심 / 이심</text>
+<rect x="92" y="508" width="216" height="24" rx="8" fill="#ffffff" stroke="#f6f8fa" stroke-width="1.5"/>
+<text x="104" y="525" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">집 찾기</text>
+<text x="362" y="210" font-size="13" fill="#9a6700" font-weight="600" text-anchor="start">다음 행동을 두 곳에서 안내</text>
+<text x="362" y="230" font-size="13" fill="#9a6700" font-weight="600" text-anchor="start">카드 하나가 다루는 상태 23개</text>
+<text x="362" y="328" font-size="13" fill="#9a6700" font-weight="600" text-anchor="start">연장 대상자도 눈에 띄는</text>
+<text x="362" y="348" font-size="13" fill="#9a6700" font-weight="600" text-anchor="start">신규 발급 버튼을 누름</text>
+<rect x="640" y="100" width="280" height="470" rx="22" fill="#ffffff" stroke="#afb8c1" stroke-width="2"/>
+<text x="780.0" y="596" font-size="13" fill="#59636e" font-weight="600" text-anchor="middle">개편 후</text>
+<rect x="658" y="124" width="244" height="150" rx="8" fill="#ddf4ff" stroke="#0969da" stroke-width="1.5"/>
+<text x="672" y="152" font-size="14" fill="#1f2328" font-weight="700" text-anchor="start">할 일</text>
+<text x="672" y="172" font-size="12" fill="#0969da" font-weight="600" text-anchor="start">다음 행동은 여기 한 곳에서만</text>
+<rect x="672" y="186" width="216" height="30" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="684" y="206" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">외국인등록증 발급: 서류 제출</text>
+<rect x="672" y="224" width="216" height="30" rx="8" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="684" y="244" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">은행 계좌 개설: 방문 일시 확인</text>
+<rect x="658" y="288" width="244" height="150" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="672" y="316" font-size="14" fill="#1f2328" font-weight="700" text-anchor="start">체류행정 서비스</text>
+<rect x="672.0" y="332" width="66.66666666666667" height="86" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+<text x="705.3333333333334" y="362" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">외국인</text>
+<text x="705.3333333333334" y="380" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">등록증 발급</text>
+<rect x="746.6666666666666" y="332" width="66.66666666666667" height="86" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+<text x="780.0" y="362" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">체류기간</text>
+<text x="780.0" y="380" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">연장</text>
+<rect x="821.3333333333334" y="332" width="66.66666666666667" height="86" rx="8" fill="#ffffff" stroke="#0969da" stroke-width="1.5"/>
+<text x="854.6666666666667" y="362" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">비자</text>
+<text x="854.6666666666667" y="380" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">변경</text>
+<rect x="678" y="390" width="52" height="20" rx="10.0" fill="#ddf4ff" stroke="#ddf4ff" stroke-width="1.5"/>
+<text x="686" y="403" font-size="10" fill="#0969da" font-weight="600" text-anchor="start">진행 중</text>
+<rect x="658" y="452" width="244" height="90" rx="8" fill="#f6f8fa" stroke="#d1d9e0" stroke-width="1.5"/>
+<text x="672" y="480" font-size="14" fill="#1f2328" font-weight="600" text-anchor="start">맞춤 서비스 카드</text>
+<text x="672" y="502" font-size="12" fill="#59636e" font-weight="400" text-anchor="start">글자 목록을 콘텐츠 카드로 바꿈</text>
+<text x="494" y="400" font-size="13" fill="#0969da" font-weight="600" text-anchor="start">서비스 3개를 같은</text>
+<text x="494" y="420" font-size="13" fill="#0969da" font-weight="600" text-anchor="start">위계로 나란히 둠</text>
+<text x="494" y="480" font-size="13" fill="#0969da" font-weight="600" text-anchor="start">진행 상태는 뱃지만.</text>
+<text x="494" y="500" font-size="13" fill="#0969da" font-weight="600" text-anchor="start">자세한 내용은</text>
+<text x="494" y="520" font-size="13" fill="#0969da" font-weight="600" text-anchor="start">서비스별 상세 페이지</text>
+</svg>
